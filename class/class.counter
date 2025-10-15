@@ -1,0 +1,14 @@
+import React from "react";
+import Counter from "./Counter";
+
+function StudentInfo() {
+  const name = 'KL University';
+  return (
+    <div>
+      <h1>Student Information of {name}</h1>
+      <Counter />
+    </div>
+  );
+}
+
+export default StudentInfo;

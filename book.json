@@ -1,0 +1,26 @@
+[
+  {
+    "title": "The Great Gatsby",
+    "author": "F. Scott Fitzgerald",
+    "price": 10.99,
+    "availability": "in stock"
+  },
+  {
+    "title": "1984",
+    "author": "George Orwell",
+    "price": 8.99,
+    "availability": "in stock"
+  },
+  {
+    "title": "To Kill a Mockingbird",
+    "author": "Harper Lee",
+    "price": 9.49,
+    "availability": "out of stock"
+  },
+  {
+    "title": "Pride and Prejudice",
+    "author": "Jane Austen",
+    "price": 7.99,
+    "availability": "in stock"
+  }
+]
